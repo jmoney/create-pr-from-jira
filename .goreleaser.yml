@@ -44,7 +44,7 @@ brews:
 
     directory: Formula
 
-    homepage: "https://jmoney.dev/create-pr-from-jira"
+    homepage: "https://jmoney.monette.io/create-pr-from-jira"
 
     description: "Creates a pull request on GitHub setting the PR title to JIRA issue title"
 
@@ -90,7 +90,7 @@ brews:
 
     directory: Formula
 
-    homepage: "https://jmoney.dev/create-pr-from-jira"
+    homepage: "https://jmoney.monette.io/create-pr-from-jira"
 
     description: "Creates a pull request on GitHub setting the PR title to JIRA issue title"
 
